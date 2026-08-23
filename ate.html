@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae - Akin S. Sokpah</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    @page {
+      size: A4;
+      margin: 14mm;
+    }
+
+    body {
+      margin: 0;
+      background: #e9ecef;
+      color: #20252b;
+      font-family: Arial, Calibri, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.48;
+    }
+
+    .resume {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 25px auto;
+      padding: 17mm 18mm;
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
+    }
+
+    .header {
+      border-bottom: 2px solid #20252b;
+      padding-bottom: 13px;
+      margin-bottom: 18px;
+    }
+
+    .header h1 {
+      margin: 0 0 4px;
+      font-size: 25pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #15191d;
+    }
+
+    .header .title {
+      margin: 0;
+      font-size: 11pt;
+      color: #555d65;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .contact-bar {
+      margin-top: 9px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 18px;
+      font-size: 9pt;
+      color: #454b51;
+    }
+
+    .section {
+      margin-top: 17px;
+    }
+
+    .section-title {
+      margin: 0 0 10px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #9ca3aa;
+      font-size: 12.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #1d2329;
+    }
+
+    .personal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 28px;
+      row-gap: 4px;
+    }
+
+    .field {
+      display: grid;
+      grid-template-columns: 105px 1fr;
+      gap: 5px;
+    }
+
+    .field-label {
+      font-weight: 700;
+    }
+
+    .field-value {
+      color: #33383e;
+    }
+
+    .entry {
+      margin-bottom: 14px;
+      break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      column-gap: 15px;
+      align-items: start;
+    }
+
+    .date {
+      font-weight: 700;
+      color: #444b52;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      color: #171b1f;
+    }
+
+    .institution {
+      margin-left: 160px;
+      margin-top: 2px;
+      font-weight: 600;
+      color: #30363c;
+    }
+
+    .location {
+      margin-left: 160px;
+      color: #606870;
+      font-size: 9.5pt;
+    }
+
+    ul.details {
+      margin: 5px 0 0 177px;
+      padding-left: 17px;
+    }
+
+    ul.details li {
+      margin: 2px 0;
+      padding-left: 2px;
+    }
+
+    .certification {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      column-gap: 15px;
+      margin-bottom: 9px;
+      break-inside: avoid;
+    }
+
+    .cert-year {
+      font-weight: 700;
+      color: #555d65;
+    }
+
+    .cert-name {
+      font-weight: 700;
+      color: #1d2329;
+    }
+
+    .cert-provider {
+      margin-top: 1px;
+      color: #4f565d;
+    }
+
+    .credential {
+      margin-top: 1px;
+      color: #626970;
+      font-size: 8.7pt;
+      word-break: break-word;
+    }
+
+    .reference {
+      margin-top: 18px;
+      padding-top: 10px;
+      border-top: 1px solid #9ca3aa;
+      font-weight: 700;
+      font-size: 10.5pt;
+    }
+
+    .reference span {
+      font-weight: 400;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .resume {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      .section,
+      .entry,
+      .certification {
+        break-inside: avoid;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+
+    @media (max-width: 800px) {
+      body {
+        background: #ffffff;
+      }
+
+      .resume {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 28px 22px;
+        box-shadow: none;
+      }
+
+      .personal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .entry-header,
+      .certification {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      .institution,
+      .location,
+      ul.details {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="resume">
+
+    <header class="header">
+      <h1>Akin S. Sokpah</h1>
+      <p class="title">Bachelor of Science in Nursing Student | Healthcare &amp; Technology</p>
+
+      <div class="contact-bar">
+        <span>+231889792996</span>
+        <span>aki.sokpah.link@gmail.com</span>
+        <span>Newland Community, Republic of Liberia</span>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">Personal Information</h2>
+
+      <div class="personal-grid">
+        <div class="field">
+          <div class="field-label">Name:</div>
+          <div class="field-value">Akin S. Sokpah</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Date of Birth:</div>
+          <div class="field-value">February 25, 2007</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Place of Birth:</div>
+          <div class="field-value">Camp 2, Harbel</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Nationality:</div>
+          <div class="field-value">Liberian</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Marital Status:</div>
+          <div class="field-value">Single</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Religion:</div>
+          <div class="field-value">Christian</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Contact:</div>
+          <div class="field-value">+231889792996</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Email:</div>
+          <div class="field-value">aki.sokpah.link@gmail.com</div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">Location:</div>
+          <div class="field-value">Newland Community, Republic of Liberia</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Educational Background</h2>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div class="date">2025 – Present</div>
+          <div class="entry-title">Bachelor of Science in Nursing (BSN)</div>
+        </div>
+
+        <div class="institution">Smythe University College</div>
+        <div class="location">Sinkor, 16th Street, Cheeseman Avenue, Liberia</div>
+
+        <ul class="details">
+          <li><strong>Status:</strong> Active Student</li>
+          <li><strong>First Semester Cumulative GPA:</strong> 2.941</li>
+          <li><strong>Clinical Chemistry:</strong> Grade A | 90.75</li>
+          <li><strong>Introduction to Physical Education:</strong> Grade A | 94.00</li>
+          <li><strong>Introduction to Biology:</strong> Grade B</li>
+          <li><strong>Fundamentals of Communication I</strong></li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div class="date">2021 – 2025</div>
+          <div class="entry-title">High School Diploma &amp; Official Transcript</div>
+        </div>
+
+        <div class="institution">Dr. Abraham S. Borbor Memorial School of Excellence</div>
+        <div class="location">Mount Barclay, Montserrado County, Liberia</div>
+
+        <ul class="details">
+          <li>Graduated with a strong 12th-grade cumulative average of <strong>80.3%</strong>.</li>
+          <li>Completed senior science and computer science tracks.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Job Experience</h2>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div class="date">2026 – Present</div>
+          <div class="entry-title">Teaching Assistant (Computer Science 102 Demonstration Lab)</div>
+        </div>
+
+        <div class="institution">Smythe University College, Department of Nursing</div>
+
+        <ul class="details">
+          <li>Manage laboratory equipment configurations and technical readiness for nursing classes.</li>
+          <li>Train and guide peers through clinical data entry and system operations.</li>
+          <li>Bridge technical computer literacy with healthcare documentation and practical clinical workflows.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-header">
+          <div class="date">2022 – 2024</div>
+          <div class="entry-title">Teaching Assistant (Mathematics)</div>
+        </div>
+
+        <div class="institution">Dr. Abraham S. Borbor Memorial School of Excellence</div>
+        <div class="location">Montserrado County, Liberia</div>
+
+        <ul class="details">
+          <li>Tutored junior high students in core mathematical equations and concepts to support successful performance in national WAEC metrics.</li>
+          <li>Maintained classroom academic logs and student learning records under teacher supervision.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Certifications</h2>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Basics of Healthcare System</div>
+          <div class="cert-provider">UniAthena / CIQ, UK — UK Level 5 Undergraduate Standard | Score: 96/100</div>
+          <div class="credential">Blockchain ID: 6469-0968-2970</div>
+        </div>
+      </div>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Introduction to Nursing</div>
+          <div class="cert-provider">OpenLearn, The Open University, UK</div>
+          <div class="credential">Course Code: NUR_1</div>
+        </div>
+      </div>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Basics in Human Resource Management</div>
+          <div class="cert-provider">UniAthena / CIQ, UK</div>
+          <div class="credential">Blockchain ID: 9375-0904-4641</div>
+        </div>
+      </div>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Strategic Planning in the AI Age</div>
+          <div class="cert-provider">HP LIFE / HP Foundation</div>
+          <div class="credential">Serial: d5db6259-97ad-4bcf-b0f5-3ab71813ddff</div>
+        </div>
+      </div>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Effective Leadership</div>
+          <div class="cert-provider">HP LIFE / HP Foundation</div>
+          <div class="credential">Serial: 7c709fba-ea07-4e42-b72e-a317bd7cbeaf</div>
+        </div>
+      </div>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Introduction to Cybersecurity Awareness</div>
+          <div class="cert-provider">HP LIFE / HP Foundation</div>
+          <div class="credential">Serial: 7042a003-3036-4cf3-9f6a-0459eca5450a</div>
+        </div>
+      </div>
+
+      <div class="certification">
+        <div class="cert-year">2026</div>
+        <div>
+          <div class="cert-name">Computer Basic Course</div>
+          <div class="cert-provider">Technology Channel Pvt. Ltd.</div>
+          <div class="credential">Serial: 39fa70b1-07c2-5142-bbf6-50f09f75c042</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reference">
+      Reference: <span>Available upon request</span>
+    </section>
+
+  </main>
+
+</body>
+</html>
